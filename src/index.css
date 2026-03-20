@@ -1,0 +1,15 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+html, body, #root {
+  height: 100%;
+}
+
+.toolbar-btn {
+  @apply px-3 py-2 rounded-xl border text-sm hover:shadow-sm transition;
+}
+
+.toolbar-btn:disabled {
+  @apply opacity-50 cursor-not-allowed hover:shadow-none;
+}
